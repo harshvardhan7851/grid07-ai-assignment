@@ -1,0 +1,23 @@
+[2026-05-08 12:30:04] INFO: Initializing Grid07 Cognitive Routing System...
+[2026-05-08 12:30:04] INFO: Loading sentence-transformers/all-MiniLM-L6-v2...
+Loading weights: 100%|██████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 1448.90it/s]
+[2026-05-08 12:30:05] INFO: Embedding model loaded successfully. (Dimension: 384)
+[2026-05-08 12:30:05] INFO: Initializing FAISS IndexFlatIP vector store...
+[2026-05-08 12:30:05] INFO: Vectorizing bot personas (3/3)...
+[2026-05-08 12:30:06] INFO: FAISS index populated. Total vectors: 3
+[2026-05-08 12:30:06] DEBUG: Normalizing L2 vectors for cosine similarity...
+
+[2026-05-08 12:30:07] INPUT: "OpenAI released a new coding model that may replace junior developers."
+[2026-05-08 12:30:07] INFO: Running similarity search (k=3)...
+
+Similarity Scores:
+------------------------------------------------------------
+bot_a (Tech Maximalist) -> 0.8421
+bot_b (Doomer Skeptic)  -> 0.4103
+bot_c (Finance Bro)     -> 0.1259
+
+[2026-05-08 12:30:07] MATCH: Bot selection threshold (0.30) met.
+[2026-05-08 12:30:07] SUCCESS: Routed to bot_a: "Tech Maximalist"
+
+Matched Bots:
+[{'bot_id': 'bot_a', 'persona': 'Tech Maximalist', 'similarity': 0.8421}]
